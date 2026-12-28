@@ -17,7 +17,6 @@ Um projeto voltado à automação de processos de negócio por meio de agentes c
 ### 3. 🛡️ **Laboratório de Cibersegurança e Defesa**
 A publicação de desafios AWS e simulações práticas ampliou o trabalho com ameaças, proteção de dados e segurança em ambientes digitais.
 
-🔗 [Cibersecurity — Desafios AWS](https://github.com/WashingtonBM/Cibersecurity-Desafios-AWS)  
 🔗 [Simulação de Malware em Python](https://github.com/WashingtonBM/-Simulando-um-Malware-de-Captura-de-Dados-Simples-em-Python-e-Aprendendo-a-se-Proteger)  
 🔗 [Ataque de Brute Force com Medusa e Kali Linux](https://github.com/WashingtonBM/Simulando-um-Ataque-de-Brute-Force-de-Senhas-com-Medusa-e-Kali-Linux)
 
